@@ -1,0 +1,52 @@
+# GPT-2 Text Generator
+
+This project is a simple command-line tool for generating text using OpenAI's GPT-2 model via the Hugging Face Transformers library.
+
+## Features
+
+- Enter a prompt and generate text completions.
+- Each generated text is saved to a separate file in the `generated_texts` directory.
+
+## Requirements
+
+- Python 3.7+
+- [transformers](https://pypi.org/project/transformers/)
+- [torch](https://pypi.org/project/torch/)
+
+## Installation
+
+1. Clone this repository.
+2. Install dependencies:
+
+   ```sh
+   pip install transformers torch
+   ```
+
+## Usage
+
+Run the script:
+
+```sh
+python text_generator.py
+```
+
+Follow the prompts in the terminal. Generated texts will be saved in the `generated_texts` folder.
+
+## Output
+
+Each generated text is saved as `generated_texts/output_N.txt`, where `N` is the output number.
+
+## Example
+
+```
+Enter your prompt (or type 'exit' to quit): dog is
+
+Generated Text:
+dog is not a threat to your safety.
+...
+Saved generated text to generated_texts/output_1.txt
+```
+
+## License
+
+MIT License
